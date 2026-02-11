@@ -1,0 +1,13 @@
+        header{
+            height: 90px;
+            background-color: tomato;
+        }
+        main{
+            background-color: skyblue;
+            height: calc(100vh - 200px);
+            overflow-y: auto;
+        }
+        nav{
+            height: 90px;
+            background-color: tomato;
+        }

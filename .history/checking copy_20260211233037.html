@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>かくにんまち</title>
+    <link rel="stylesheet" href="css/ress.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/checking copy.css.css">
+</head>
+<body>
+    <header>
+        <h1>やること</h1>
+        <div class="notification">
+            <a href="#"><img src="img/tuuchi_icon.png" alt=""></a>
+        </div>
+    </header>
+    
+    <main>
+        <div class="tab_button">
+            <div class="tab">
+                <p class="check"><a href="checking.html">かくにんまち</a></p>
+                <p class="done"><a href="check_done.html">完了</a></p>
+            </div>
+        </div>
+
+        <div class="detailWrap">
+            <div class="detail">
+                <div class="title">
+                    <p>皿あらい</p>
+                </div>
+                <img src="img/picture.png" alt="写真">
+                <div class="audio">
+                    <img src="img/playback.png" alt="再生">
+                    <input type="range">
+                </div>
+                <div class="reaction_btn">
+    <input type="checkbox" id="check_good" name="reaction" value="good">
+    <label for="check_good" class="reaction_label">
+        <div class="icon_circle blue"><img src="img/good.png" alt="いいね"></div>
+    </label>
+
+    <input type="checkbox" id="check_smile" name="reaction" value="smile">
+    <label for="check_smile" class="reaction_label">
+        <div class="icon_circle yellow"><img src="img/bx_smile.png" alt="ニコちゃん"></div>
+    </label>
+
+    <input type="checkbox" id="check_heart" name="reaction" value="heart">
+    <label for="check_heart" class="reaction_label">
+        <div class="icon_circle pink"><img src="img/mdi_heart.png" alt="ハート"></div>
+    </label>
+</div>
+                <div class="comment">
+                    <input type="text" placeholder="コメントを追加">
+                </div>
+                <div class="action_btn">
+                    <div class="done_btn">
+                        <img src="img/check.png" alt="">
+                        <p>できたね！</p>
+                    </div>
+                    <div class="not_done_btn">
+                        <img src="img/entypo_cross.png" alt="">
+                        <p>もう少し</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <nav>
+        <div class="button_bar">
+            <div class="nav_button">
+                <a href="task_page.html">
+                    <img src="img/yarukoto.png" alt="やること">
+                    <p>やること</p>
+                </a>
+            </div>
+            <div class="nav_button">
+                <a href="checking.html">
+                    <img src="img/kakuninn_icon.png" alt="かくにん">
+                    <p>かくにん</p>
+                </a>
+            </div>
+            <div class="nav_button">
+                <a href="#">
+                    <img src="img/kiroku_icon.png" alt="記録">
+                    <p>記録</p>
+                </a>
+            </div>
+            <div class="nav_button">
+                <a href="#">
+                    <img src="img/settei_icon.png" alt="設定">
+                    <p>設定</p>
+                </a>
+            </div>
+        </div>
+    </nav>
+</body>
+</html>

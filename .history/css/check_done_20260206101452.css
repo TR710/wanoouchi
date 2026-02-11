@@ -1,0 +1,8 @@
+.tab{
+    display: flex;
+    align-items: center;
+    width: 270px;
+    height: 52px;
+    background-color: #fff;
+    border-radius: 13px;
+}

@@ -1,0 +1,16 @@
+main{
+    .new_item{
+        a{
+            width: 265px;
+            height: 122px;
+            border-radius: 20px;
+            border: 4px solid #79B5FF;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            p{
+                align-items: center;
+            }
+        }
+    }
+}

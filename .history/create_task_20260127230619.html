@@ -1,0 +1,75 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>おてつだいを作成</title>
+    <link rel="stylesheet" href="css/ress.css">
+    <link rel="stylesheet" href="css/create_task.css">
+</head>
+<body>
+    <header>
+        <h1>おてつだいを作成</h1>
+    </header>
+    <main>
+        <p>やってほしいことのタイトル</p>
+        <input type="text" class="custom_task">
+        <p>やってほしいことの説明</p>
+        <input type="text" class="custom_task">
+
+        <p>おこづかい</p>
+        <input type="text" class="custom_task">
+
+    </main>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>おてつだいを作成</title>
+    <link rel="stylesheet" href="css/ress.css">
+    <link rel="stylesheet" href="css/create_task.css">
+
+</head>
+<body class="create-page">
+
+    <header class="header-simple">
+        <a href="index.html" class="back-arrow">＜</a>
+        <h1>おてつだいを作成</h1>
+    </header>
+
+    <main class="form-container">
+        <section class="icon-selection">
+            <p class="label-text">アイコン</p>
+            <div class="icon-wrapper">
+                <div class="main-icon-box">
+                    <img src="icon_plate.png" alt="皿洗い" class="selected-icon">
+                </div>
+                <button class="add-icon-btn">+</button>
+            </div>
+        </section>
+
+        <div class="input-group">
+            <p class="label-text">やってほしいことのタイトル</p>
+            <input type="text" placeholder="皿洗い" class="custom-input">
+        </div>
+
+        <div class="input-group">
+            <p class="label-text">やってほしいことの説明</p>
+            <input type="text" placeholder="6時までにお風呂をそうじしてほしい" class="custom-input">
+        </div>
+
+        <div class="input-group">
+            <p class="label-text">お金</p>
+            <input type="text" placeholder="20輪" class="custom-input">
+        </div>
+
+        <div class="button-area">
+            <button class="submit-blue-btn">追加</button>
+        </div>
+    </main>
+
+</body>
+</html>

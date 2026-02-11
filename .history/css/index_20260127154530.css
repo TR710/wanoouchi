@@ -1,0 +1,13 @@
+main{
+    .new_item{
+        width: 265px;
+        height: 122px;
+        border-radius: 20px;
+        border: 4px solid #79B5FF;
+        background-color: #fff;
+        a{
+            display: flex;
+            align-items: center;
+        }
+    }
+}

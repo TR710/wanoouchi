@@ -1,0 +1,30 @@
+main{
+    .new_item{
+        display: flex;
+        justify-content: center;
+        margin-top: 50px;
+        a{
+            width: 265px;
+            height: 122px;
+            border-radius: 20px;
+            border: 4px solid #79B5FF;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            p{
+                font-size: 1.6rem;
+            }
+        }
+    }
+    .suggest_items{
+        display: flex;
+        .item{
+            width: 265px;
+            height: 122px;
+            border-radius: 20px;
+            border: 4px solid #79B5FF;
+            background-color: #fff;
+        }
+    }
+}

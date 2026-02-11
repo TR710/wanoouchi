@@ -1,0 +1,57 @@
+main{
+    .new_item{
+        display: flex;
+        justify-content: center;
+        margin-top: 50px;
+        a{
+            width: 265px;
+            height: 122px;
+            background-color: #fff;
+            border: 4px solid #79B5FF;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            p{
+                font-size: 1.6rem;
+            }
+        }
+    }
+
+
+    .sub_title{
+        margin: 20px 0;
+        padding-left: 64px;
+    }
+
+
+    .suggest_items{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        .item{
+            width: 265px;
+            height: 122px;
+            background-color: #fff;
+            border: 4px solid #79B5FF;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            .item_title{
+                .title{
+                    font-size: 1.6rem;
+                }
+                .addition_button{
+                    font-size: 1.2rem;
+                    background-color: #FFDA6B;
+                    border: 1px solid #6F6F6F;
+                }
+            }
+        }
+    }
+
+
+}

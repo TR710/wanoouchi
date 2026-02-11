@@ -1,0 +1,88 @@
+.tab_button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 21px;
+    .tab{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 270px;
+        height: 52px;
+        background-color: #fff;
+        border-radius: 13px;
+        gap: 8px;
+        .check{
+            background-color:#79B5FF;
+            width: 120px;
+            height: 43px;
+            border-radius: 8px;
+            a{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 100%;
+                height: 100%;
+                font-size: 1.6rem;
+                color: #fff;
+            }
+        }
+        .done{
+            background-color:  #fff;
+            width: 120px;
+            height: 43px;
+            border-radius: 8px;
+            a{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 100%;
+                height: 100%;
+                font-size: 1.6rem;
+                color: #4b4b4b;;
+            }
+        }
+    }
+}
+
+.detailWrap{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .detail{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: #fff;
+        border: solid 1px #79B5FF;
+        border-radius: 43px;
+        width: 342px;
+        height: 519px;
+        .title{
+            font-size: 1.6rem;
+            margin: 22px 0;
+        }
+        .reaction_btn{
+            display: flex;
+    
+        }
+        .action_btn{
+            display: flex;
+            .done_btn{
+                display: flex;
+                background-color: #FFD027;
+                border: #4b4b4b 1px solid;
+                border-radius: 18px;
+            }
+            .not_done_btn{
+                display: flex;
+                background-color: #FFD027;
+                border: #4b4b4b 1px solid;
+                border-radius: 18px;
+        
+            }
+        }
+    }
+}

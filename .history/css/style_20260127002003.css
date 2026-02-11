@@ -1,0 +1,13 @@
+        header{
+            height: 80px;
+            background-color:#FFD027;
+        }
+        main{
+            background-color: #FFD027;
+            height: calc(100vh - 200px);
+            overflow-y: auto;
+        }
+        nav{
+            height: 90px;
+            background-color:#FFD027;
+        }

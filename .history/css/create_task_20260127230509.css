@@ -1,0 +1,138 @@
+/* .custom_task {
+    width: 260px;
+    height: 45px;
+    border: 2px solid #99CCFF;
+    border-radius: 12px;
+    background: #fff;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+} */
+ /* 背景色と基本設定 */
+.create-page {
+    background-color: #FFF9E5;
+    color: #555;
+}
+
+/* ヘッダー */
+.header-simple {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px 20px;
+    position: relative;
+}
+
+.back-arrow {
+    position: absolute;
+    left: 30px;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #000;
+}
+
+.header-simple h1 {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* フォーム全体のコンテナ */
+.form-container {
+    padding: 0 40px;
+}
+
+.label-text {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    margin-left: 5px;
+}
+
+/* アイコン部分 */
+.icon-selection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.icon-wrapper {
+    position: relative;
+    width: 100px;
+    height: 100px;
+}
+
+.main-icon-box {
+    width: 100%;
+    height: 100%;
+    background: white;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.selected-icon {
+    width: 70%;
+    height: auto;
+}
+
+.add-icon-btn {
+    position: absolute;
+    bottom: -5px;
+    right: -5px;
+    width: 40px;
+    height: 40px;
+    background: white;
+    border: 2px solid #555;
+    border-radius: 50%;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* 入力フィールド */
+.input-group {
+    margin-bottom: 25px;
+}
+
+.custom-input {
+    width: 100%;
+    padding: 15px 20px;
+    border: 2px solid #99CCFF; /* 水色の枠線 */
+    border-radius: 12px;
+    background: white;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+}
+
+/* 追加ボタン */
+.button-area {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.submit-blue-btn {
+    width: 160px;
+    padding: 15px 0;
+    background: #80BFFF; /* 明るい青 */
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 4px 0 #66A3FF; /* ボタンの厚み（影） */
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.submit-blue-btn:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #66A3FF;
+}
