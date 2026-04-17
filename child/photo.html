@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <meta charset="UTF-8">
+    <title>画像アップロードプレビュー</title>
+    <style>
+        /* 全体の背景色 */
+        body {
+            background-color: #FFF9E5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;
+        }
+
+        /* 白いカード部分 */
+        .card {
+            background-color: white;
+            border: 4px solid #80BFFF;
+            border-radius: 40px;
+            width: 320px;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .title {
+            font-weight: bold;
+            color: #444;
+            margin-bottom: 25px;
+        }
+
+        /* 画像アップロードエリア */
+        .upload-area {
+            background-color: #80BFFF;
+            width: 200px;
+            height: 200px;
+            margin: 0 auto 30px;
+            border-radius: 20px;
+            position: relative;
+            cursor: pointer;
+            overflow: hidden; /* はみ出た画像を隠す */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* 四隅の枠線 L字型 */
+        .corner {
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            border: 3px solid #333;
+        }
+        .tl { top: 15px; left: 15px; border-right: none; border-bottom: none; }
+        .tr { top: 15px; right: 15px; border-left: none; border-bottom: none; }
+        .bl { bottom: 15px; left: 15px; border-right: none; border-top: none; }
+        .br { bottom: 15px; right: 15px; border-left: none; border-top: none; }
+
+        /* アイコン画像 or プレビュー画像 */
+        #preview {
+            max-width: 60%;
+            max-height: 60%;
+            object-fit: contain;
+        }
+
+        /* 画像が選択された後のスタイル */
+        .is-selected #preview {
+            max-width: 100%;
+            max-height: 100%;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* ボタンのスタイル */
+        .btn {
+            display: block;
+            width: 220px;
+            margin: 10px auto;
+            padding: 10px;
+            border-radius: 25px;
+            border: 2px solid #333;
+            background-color: #FFD233;
+            font-weight: bold;
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+        }
+
+        /* ファイル入力は隠す */
+        #file-input {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="title">できたようすをとろう！</div>
+
+    <div class="upload-area" onclick="document.getElementById('file-input').click()">
+        <div class="corner tl"></div>
+        <div class="corner tr"></div>
+        <div class="corner bl"></div>
+        <div class="corner br"></div>
+        
+        <img id="preview" src="https://cdn-icons-png.flaticon.com/512/1160/1160358.png" alt="icon">
+    </div>
+
+    <input type="file" id="file-input" accept="image/*">
+
+    <div class="btn">ボイスメッセージを送ろう！</div>
+    <div class="btn" style="width: 120px;"><a href="checking.html">▷ おくる</a></div>
+</div>
+
+<script>
+    const fileInput = document.getElementById('file-input');
+    const preview = document.getElementById('preview');
+    const uploadArea = document.querySelector('.upload-area');
+
+    fileInput.addEventListener('change', function(e) {
+        const file = e.target.files[0];
+        if (file) {
+            const reader = new FileReader();
+            reader.onload = function(event) {
+                preview.src = event.target.result;
+                uploadArea.classList.add('is-selected'); // 枠いっぱいに表示するスタイルを適用
+            }
+            reader.readAsDataURL(file);
+        }
+    });
+</script>
+
+</body>
+</html>

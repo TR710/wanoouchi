@@ -1,0 +1,58 @@
+.tab_btn {
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 323px;
+    height: 51px;
+    border-radius: 25px;
+    margin-top: 20px;
+    margin-left: 34px;
+    margin-bottom: 32px;
+    .tab {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        a{
+            font-size: 1.6rem;
+            color: #4b4b4b;
+        }
+    }
+}
+
+.tab_btn .tab a.main {
+    color: #79B5FF; 
+    font-weight: bold; 
+}
+
+
+
+
+.itemWrap{
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    gap: 26px;
+    margin-left: 42px;
+    .item{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 140px;
+        height: 140px;
+        background-color: #fff;
+        border: 4px solid #79B5FF;
+        border-radius: 23px;
+        .detail{
+            text-align: center;
+            .title{
+                font-size: 1.6rem;
+            }
+            .money{
+                font-size: 1.6rem;
+            }
+        }
+    }
+}

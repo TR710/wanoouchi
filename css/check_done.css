@@ -49,8 +49,10 @@
 .itemWrap{
     display: flex;
     align-items: center;
-    justify-content: center;
+    /* justify-content: center; */
     gap: 26px;
+    margin-left: 42px;
+
     .item{
         display: flex;
         flex-direction: column;
